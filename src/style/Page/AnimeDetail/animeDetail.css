@@ -1,0 +1,197 @@
+.anime-page {
+  box-sizing: border-box; 
+  font-family: "Circe";
+}
+
+.player_wrapper{
+   background-color: #000000f8;
+}
+.player_container{
+    border-left: 1px solid rgba(0, 0, 0, 0.267);
+  border-right: 1px solid rgba(0, 0, 0, 0.338);
+
+  padding: 20px 0px;
+  max-width: 1280px;
+
+  margin-bottom: 20px;
+}
+.anime-page__container {
+  border-left: 1px solid rgba(0, 0, 0, 0.267);
+  border-right: 1px solid rgba(0, 0, 0, 0.338);
+  margin-top: 20px;
+
+    max-width: 1240px;
+  background-color: rgb(255, 255, 255);
+
+  margin-bottom: 20px;
+}
+
+.anime-page__card {
+  padding-inline: 1rem;
+}
+
+.anime-page__info {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+
+}
+.anime--page-img {
+  width: 240px;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.307);
+}
+
+.anime-page__poster-continue {
+  background-color: rgb(236, 18, 123);
+  height: 34px;
+  border-radius: 666px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: aliceblue;
+  font-family: "CirceBold";
+  font-weight: 700;
+  border: 1px solid;
+    border: 1px solid rgba(0, 0, 0, 0.208)  ;
+    margin-bottom: 10px
+   
+}
+.btn-passive{
+  background-color: rgba(253, 244, 244, 0.612);
+}
+
+
+.anime-page__description {
+  display: grid;
+  grid-template-columns: auto 1fr; /* label по ширине контента, value растягивается */
+  gap: 31px 60px;/* вертикальный и горизонтальный отступы */
+  align-items: baseline; 
+  padding-left: 20px;/* текст на одной линии */
+}
+.left{
+  color:  rgba(0, 0, 0, 0.593);
+}
+.right{
+  color: rgb(7, 7, 9);
+}
+
+.anime-page__label-type { grid-column: 1; grid-row: 1; }
+.anime-page__label-episode { grid-column: 1; grid-row: 2; }
+.anime-page__label-genres { grid-column: 1; grid-row: 3; }
+.anime-page__label-age-rating { grid-column: 1; grid-row: 4; }
+.anime-page__label-is-released { grid-column: 1; grid-row: 5; }
+.anime-page__label-original-source { grid-column: 1; grid-row: 6; }
+.anime-page__label-year-season { grid-column: 1; grid-row: 7; }
+
+/* Все value идут во вторую колонку */
+.anime-page__value-type { grid-column: 2; grid-row: 1; }
+.anime-page__value-episode { grid-column: 2; grid-row: 2; }
+.anime-page__value-genres { grid-column: 2; grid-row: 3; }
+.anime-page__value-age-rating { grid-column: 2; grid-row: 4; }
+.anime-page__value-is-released { grid-column: 2; grid-row: 5; }
+.anime-page__value-original-source { grid-column: 2; grid-row: 6; }
+.anime-page__value-year { grid-column: 2; grid-row: 7; }
+
+
+.anime-page__opisaniye__description {
+  font-size: 18px;
+  color: rgb(95, 95, 95);
+
+}
+
+
+
+
+.anime_episode_list {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+  cursor: pointer;
+  appearance: none; /* убирает стандартную стрелку */
+  background-image: url("data:image/svg+xml;..."); /* своя стрелка */
+}
+
+
+.anime_episode_list:hover {
+  border-color: #ff6b6b;
+}
+
+.anime_episode_list:focus {
+  outline: none;
+  box-shadow: 0px 10px 10px 3px rgba(177, 16, 16, 0.146);
+  
+}
+
+
+
+
+.episode-slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.slider-btn {
+  width: 40px;
+  height: 40px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.player_wrapper_text{
+  color: white;
+}
+.slider-btn:hover {
+  background-color: #555;
+}
+.episode__number{
+  color: white;
+}
+
+.episodes-wrapper {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  flex: 1;
+  padding: 8px 0;
+}
+
+.episode-box {
+  min-width: 60px;
+  padding: 10px;
+  background-color: #6969699f;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+    color: white;
+}
+
+.episode-box.active {
+  background-color: #ff6b6b;
+  color: white;
+  transform: scale(1.05);
+}
+.episode-box.active:hover {
+  background-color: #ff6b6b;
+  color: white;
+  transform: scale(1.05);
+}
+
+.episode-box:hover {
+  background-color: #e0e0e0;
+}
+.player_roll{
+
+  height: 720px;
+  
+}
+.player_react{
+  width: 100% !important;
+  height: 100% !important;
+}

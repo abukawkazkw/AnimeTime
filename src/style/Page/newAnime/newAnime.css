@@ -1,0 +1,125 @@
+html {
+  scroll-behavior: smooth !important;
+}
+.newAnime {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.newAnime .container {
+  max-width: 1280px !important;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+.newAnime .text-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 16px;
+}
+
+.newAnime .text-main {
+  font-family: "Circe", sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.5rem, 5vw, 1.2rem);
+  padding: 0 20px;
+}
+
+.newAnime .newAnime-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(15px, 3vw, 30px);
+  align-items: stretch;
+  color: black  ;
+  width: 100%;  
+
+  margin: 0 auto;
+  box-sizing: border-box;
+  margin-bottom: 40px;
+}
+
+.newAnime .anime-item {
+  background-color: rgb(254, 237, 237);
+
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  border: 1px solid rgba(0, 0, 0, 0.125);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+
+
+
+.newAnime-img ,.anime-card-image_s {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+
+  
+}
+
+.newAnime ,.newText {
+font-family: "CirceBold";
+font-size: 20px;
+padding: 10px 3px;
+white-space: nowrap;
+ color: #e4529b;
+
+}
+.newAnime-listt:hover   .newText {
+  color: #ec4899;
+}
+
+/* Дополнительные улучшения для очень маленьких экранов */
+@media (max-width: 480px) {
+  .newAnime .container {
+    padding: 0 12px;
+  }
+  
+  .newAnime .newAnime-list {
+    gap: 12px;
+  }
+  
+  .newAnime .newText {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+
+/* Для средних экранов (планшеты) */
+@media (min-width: 481px) and (max-width: 768px) {
+  .newAnime .newAnime-list {
+    gap: 20px;
+  }
+}
+
+/* Для больших экранов */
+@media (min-width: 1280px) {
+  .newAnime .container {
+    padding: 0;
+  }
+  
+  .newAnime .newAnime-list {
+    gap: 30px;
+  }
+}
+
+/* Для очень широких экранов */
+@media (min-width: 1920px) {
+  .newAnime .container {
+    max-width: 1280px !important;
+  }
+  
+  .newAnime .newAnime-list {
+    gap: 35px;
+  }
+}

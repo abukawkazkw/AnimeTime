@@ -1,0 +1,15 @@
+import "./Hero.css"
+import "./index.css"
+import "./searchBar.css"
+import  "./animeCard.css"
+import "./footer.css"
+import "./header.css"
+import "./app.css"
+import "./components/Buttons/Button_next.css"
+
+import "./utils/VideoPlayer.css"
+import "./Page/Profile/Progile.css"
+
+import "./Page/Login/Login.css"
+import "./Page/newAnime/newAnime.css"
+import "./Page/AnimeDetail/animeDetail.css"

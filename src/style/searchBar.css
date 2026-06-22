@@ -1,0 +1,95 @@
+.search-bar-container {
+  max-width: 1280px;
+  padding-inline: 15px;
+  margin: 0 auto 0;
+  padding-top: 40px;
+}
+
+.search-bar-inner {
+
+}
+
+.mobile-menu-btn {
+  display: none;
+}
+
+.search-input-wrapper {
+  font-family: "Circe";
+  font-size: 19px;
+  font-weight: 400;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 2px solid rgb(69, 43, 43);
+  max-height: 40px;
+}
+
+.bm {
+  display: flex;
+  width: 100%;
+}
+
+.search-icon {
+  margin-top: 5px;
+  padding-right: 7px;
+}
+
+/* ========== ДОБАВЛЯЕМ TRANSITION (ВОТ ЧЕГО НЕ ХВАТАЛО) ========== */
+
+/* Transition для placeholder */
+.search-input-wrapper input::placeholder {
+  transition: color 0.3s ease;
+}
+
+/* Для браузера Chrome/Safari */
+.search-input-wrapper input::-webkit-input-placeholder {
+  transition: color 0.3s ease;
+}
+
+/* Для Firefox */
+.search-input-wrapper input::-moz-placeholder {
+  transition: color 0.3s ease;
+}
+
+/* Transition для кнопки */
+.search-input-wrapper .filter-btn {
+  transition: color 0.3s ease;
+}
+
+/* Transition для svg */
+.search-input-wrapper .search-s {
+  transition: color 0.3s ease;
+}
+
+/* ========== ХОВЕРЫ (оставляем как есть) ========== */
+
+.search-input-wrapper:hover input::placeholder {
+  color: #fa2d75;
+}
+
+.search-input-wrapper:hover .filter-btn {
+  color: #fa2d75;
+}
+
+.search-input-wrapper:hover .search-s {
+  color: #fa2d75;
+}
+
+/* ========== ОСТАЛЬНЫЕ СТИЛИ ========== */
+
+.search-input {
+  width: 100%;
+}
+
+.filter-btn-wrapper {
+  margin-top: 2px;
+}
+
+.filter-btn {
+  border: 0;
+  background: transparent; /* Добавил для чистоты */
+  cursor: pointer; /* Добавил для указателя */
+}

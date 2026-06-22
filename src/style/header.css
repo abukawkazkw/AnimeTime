@@ -1,0 +1,185 @@
+/* header.css */
+
+@font-face {
+  font-family:  "Circe" ;
+  src: url(../Fonts/Circe_Regular.otf);
+}
+@font-face {
+  font-family:  "CirceBold" ;
+  src: url(../Fonts/ofont.ru_Circe.ttf );
+}
+
+.header {
+   
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  border-bottom: 1px solid #e1e1e1;
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+}
+.containerr{
+   margin-left: auto;
+  margin-right: auto;
+  max-width: 1280px;
+   padding-left: 1rem;
+  padding-right: 1rem;
+}
+.header-container {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1280px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+
+
+}
+.logo-img{
+  margin-bottom: 9px;
+  filter: drop-shadow(0px 0px 0px rgba(206, 104, 209, 0));
+  transition: all  0.4s ease;
+
+  
+}
+.logo-img:hover{
+
+filter: drop-shadow(0 0 8px #ff7fdb) brightness(1.2);
+}
+
+
+
+.logo-highlight {
+  color: #ec4899;
+}
+
+.logo-pulse {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: #ec4899;
+  margin-top: 0.5rem;
+  animation: pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Desktop Navigation */
+.desktop-nav {
+  display: none;
+  align-items: center;
+  gap: 2rem;
+  font-size: 1.075rem;
+  font-family: "CirceBold";
+  font-weight: 500;
+  color: #141510;
+}
+
+@media (min-width: 768px) {
+  .desktop-nav {
+    display: flex;
+  }
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #141510;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #ec4899;
+}
+
+.nav-link--active {
+  color: #ec4899;
+}
+
+/* User Actions */
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Search Button */
+.search-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  color: #9ca3af;
+  background: transparent;
+  border: none;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-btn:hover {
+  color: #111827;
+  background-color: #f3f4f6;
+}
+
+@media (min-width: 768px) {
+  .search-btn {
+    display: flex;
+  }
+}
+
+/* Login Button */
+.login-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background-color: #fa2d75;
+
+  background-image: url(../img/ligt.png);
+  background-repeat: no-repeat;
+
+background-position:  bottom right;
+background-size: contain;
+  font-family: "Circe";
+  width: 73px;
+  height: 33px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.login-btn:hover {
+  background-color: #db2777;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.2);
+}
+
+.login-btn:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06), 0 0 0 0 rgba(236, 72, 153, 0.2);
+}

@@ -1,0 +1,31 @@
+ .button_next_page {
+   
+  padding-block: 15px;
+  padding-inline: 33px; 
+  background-color: #000000b4;
+  font-size: 16px;
+    border-radius: 24px;
+    color: aliceblue;
+    font-family: "Circe";
+      border: 1px solid rgba(0, 0, 0, 0.501);
+
+  box-shadow: 1px 1px 10px  black;
+  transition: all 0.3s ;
+
+}
+ .button_next_page:hover {
+
+transform: translateY(-5px);
+  border: 1px solid rgba(0, 0, 0, 0);
+  box-shadow: 1px 1px 50px  black;
+  background-color: #c1c1c1;
+    border-radius: 24px;
+    color: rgb(67, 67, 67);
+font-size: 19px;
+}
+.button_wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}

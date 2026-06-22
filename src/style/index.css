@@ -1,0 +1,118 @@
+
+/* section.css */
+.MainAnime-cardWrapper{
+
+
+  background-color: #fff4ea;
+  border: 1px solid rgba(0, 0, 0, 0.294);
+  border-radius: 2rem;
+  overflow: hidden;
+ overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+font-size: clamp(0.575rem, 3vw, 1.15rem);
+font-family: "Circe";
+}
+.MainAnime-cardWrapper:hover{
+  transform: translateY(-8px);  
+}
+.section {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5rem 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 640px) {
+  .section {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.section-title--highlight {
+  background: linear-gradient(to right, #ec4899, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-header:hover .section-title {
+  color: #ec4899;
+}
+
+.section-header:hover .section-title--highlight {
+  color: #ec4899;
+  background: none;
+  -webkit-background-clip: unset;
+  background-clip: unset;
+}
+
+.section-title-icon {
+  width: 24px;
+  height: 24px;
+  opacity: 0;
+  transform: translateX(-0.5rem);
+  transition: all 0.2s ease;
+  color: #ec4899;
+}
+
+.section-header:hover .section-title-icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.section-link {
+  display: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ec4899;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.section-link:hover {
+  color: #be185d;
+}
+
+@media (min-width: 640px) {
+  .section-link {
+    display: block;
+  }
+}
+
+.section-grid {
+  display: grid;
+  
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin-bottom: 2rem;
+}
+
