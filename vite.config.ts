@@ -1,9 +1,11 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import { base } from 'motion/react-client';
 import path from 'path';
 import {defineConfig, loadEnv} from 'vite';
 
 export default defineConfig(({mode}) => {
+  base:"/AnimeTime";
   const env = loadEnv(mode, '.', '');
   return {
     plugins: [react(), tailwindcss()],
